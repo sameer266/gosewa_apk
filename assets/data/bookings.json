@@ -1,0 +1,44 @@
+[
+    {
+        "title": "Midsize SUV",
+        "subtitle": "Nissan Qashqai or similar . New Model and working fine",
+        "imageUrl": "assets/images/car_bg.png",
+        "seats": 5,
+        "transmission": "Manual",
+        "price": 120,
+        "totalPrice": 123,
+        "dealLabel": "Great Deal",
+        "rating": 84,
+        "ratingLabel": "Excellent",
+        "reviewsCount": 758,
+        "providerLogoUrl": "assets/logo/logo_main.png"
+    },
+    {
+        "title": "Midsize SUV",
+        "subtitle": "Nissan Qashqai or similar",
+        "imageUrl": "assets/images/bus_bg.png",
+        "seats": 5,
+        "transmission": "Manual",
+        "price": 121,
+        "totalPrice": 124,
+        "dealLabel": null,
+        "rating": 87,
+        "ratingLabel": "Excellent",
+        "reviewsCount": 422,
+        "providerLogoUrl": "assets/logo/logo_main.png"
+    },
+    {
+        "title": "Luxury Sedan",
+        "subtitle": "BMW 5 Series or similar",
+        "imageUrl": "assets/images/tuktuk.png",
+        "seats": 4,
+        "transmission": "Automatic",
+        "price": 200,
+        "totalPrice": 215,
+        "dealLabel": "Limited Offer",
+        "rating": 90,
+        "ratingLabel": "Superb",
+        "reviewsCount": 540,
+        "providerLogoUrl": "assets/logo/logo_main.png"
+    }
+]

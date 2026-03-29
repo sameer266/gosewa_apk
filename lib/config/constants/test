@@ -1,0 +1,41 @@
+{
+  "id": 15,
+  "schedule": {
+    "id": 16,
+    "bus": {
+      "id": 11,
+      "bus_number": "BA 14651",
+      "bus_type": "deluxe_bus",
+      "total_seats": 37,
+      "features": [
+        "ac",
+        "charging",
+        "fan",
+        "wifi"
+      ],
+      "bus_image": "/media/bus_images/hg_wow.jpg"
+    },
+    "route": {
+      "id": 7,
+      "source": "Kathmandu",
+      "image": "/media/route-img/WhatsApp_Image_2025-05-21_at_5.48.56_PM.jpeg",
+      "destination": "Pokhara",
+      "distance": "162.00",
+      "estimated_time": 8
+    },
+    "departure_time": "2025-05-24T07:20:00+05:45",
+    "arrival_time": "2025-05-25T08:20:00+05:45",
+    "date": "2025-05-23T12:06:17.518978+05:45",
+    "price": "1200.00",
+    "available_seats": 25,
+    "status": "upcoming"
+  },
+  "seat": [
+    "C1",
+    "D1"
+  ],
+  "booking_status": "pending",
+  "booked_at": "2025-05-23T16:52:23.801011+05:45",
+  "user": 2,
+  "bus": 11
+}
